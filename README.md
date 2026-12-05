@@ -1,5 +1,5 @@
 # Grupo2_LogicaProgramacao
-Repositório dedicado ao Trabalho em Grupo da disciplina de Lógica de Programação
+Repositório dedicado ao Trabalho em Grupo da disciplina de Lógica de Programação.
 
 ## Participantes do grupo:
 - Ana Beatriz De Mello Pereira
